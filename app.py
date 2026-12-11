@@ -236,6 +236,7 @@ if st.sidebar.button("📖 Ver visitas"):
                 visitas,
                 columns=["email", "comment"]
             )
+            df_visitas["email"] = "Oculto por privacidad"
 
             st.write(f"Total de visitas: {len(df_visitas)}")
 
